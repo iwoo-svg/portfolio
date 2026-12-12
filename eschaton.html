@@ -1,0 +1,76 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Eschaton — Iris Woo</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body class="project-page">
+
+  <!-- About -->
+  <div class="about" id="about-panel">
+    <p>Iris Woo is a designer based in Providence and Seoul, currently studying at RISD.</p>
+    <p>Her work explores how information, language, and time can be turned into experiences people can touch, read, and leave behind.</p>
+    <p>iwoo@risd.edu</p>
+  </div>
+
+  <!-- 상단 -->
+  <header class="header">
+    <span></span>
+    <a class="logo" href="index.html">Iris <i>W</i>oo</a>
+    <button id="about-button">About</button>
+  </header>
+
+  <a class="back" href="index.html">← All works</a>
+
+  <main class="project">
+
+    <!-- 왼쪽: 슬라이드 (누르면 다음 장) + 바로 아래 번호 -->
+    <div>
+      <div class="slides">
+        <video class="slide is-active" src="images/eschaton-1.mp4" poster="images/eschaton-1.jpg" autoplay muted loop playsinline preload="auto"></video>
+        <video class="slide" src="images/eschaton-2.mp4" poster="images/eschaton-2.jpg" autoplay muted loop playsinline preload="auto"></video>
+        <video class="slide" src="images/eschaton-3.mp4" poster="images/eschaton-3.jpg" autoplay muted loop playsinline preload="auto"></video>
+      </div>
+      <div class="slides__nav">
+        <button id="prev">←</button>
+        <p><span id="slide-number">1</span> / 3</p>
+        <button id="next">→</button>
+      </div>
+    </div>
+
+    <!-- 오른쪽: 작업 설명 -->
+    <div class="project__info">
+      <p class="project__title">Eschaton</p>
+      <p class="project__sub">Motion Series</p>
+      <div class="row">
+        <p>Overview</p>
+        <p>A series of short moving images imagining the end of the world through mythical creatures, fire, and light.</p>
+      </div>
+      <div class="row">
+        <p>Tools</p>
+        <p>Image generation, After Effects</p>
+      </div>
+    </div>
+
+  </main>
+
+  <!-- 왼쪽 위: Index 패널 -->
+  <div class="panel" id="index-panel">
+    <button class="panel__tab" id="index-button">
+      <span>Index</span>
+      <span class="burger"></span>
+    </button>
+    <nav class="panel__body">
+      <a href="index.html"><span>000</span><span>All Works</span></a>
+      <a href="eschaton.html"><span>001</span><span>Eschaton</span></a>
+      <a href="naitkaps.html"><span>002</span><span>Naitkaps</span></a>
+      <a href="not-part-of-the-mix.html"><span>003</span><span>Not Part of the Mix</span></a>
+      <a href="aisthesis.html"><span>004</span><span>Aisthēsis</span></a>
+    </nav>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>

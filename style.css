@@ -32,7 +32,7 @@
 body {
   background-color: var(--bg);
   color: var(--ink);
-  font-family: "Haas", "Helvetica Neue", Helvetica, Arial, sans-serif;
+  font-family: "Haas", "Helvetica Neue", Helvetica, Arial, "Apple SD Gothic Neo", sans-serif;
   font-size: 11px;
   line-height: 1.4;
   /* 페이지가 열릴 때 천천히 나타나기 */
@@ -75,7 +75,7 @@ button {
   z-index: 30;
 }
 
-/* 이름은 가운데, About은 오른쪽 (왼쪽 빈 칸 + 이름 + About) */
+/* 왼쪽 About, 가운데 이름, 오른쪽 KR / EN (세 칸 같은 너비) */
 .header > * {
   flex: 1;
 }
@@ -84,23 +84,70 @@ button {
   text-align: center;
 }
 
-#about-button {
-  text-align: right;
-}
-
 .logo i {
   margin: 0 0.15em;
+}
+
+#about-button {
+  text-align: left;
 }
 
 #about-button:hover {
   text-decoration: underline;
 }
 
-/* About 글: 오른쪽 위에서 열려요 */
+/* About이 열리면 About 글씨도 흰색 (어두운 박스 위에 겹쳐 보이니까) */
+.about.is-open ~ .header #about-button {
+  color: var(--bg);
+}
+
+/* KR / EN */
+.lang {
+  text-align: right;
+  color: var(--mute);
+}
+
+.lang button:hover {
+  color: var(--ink);
+}
+
+/* 지금 선택된 언어는 진하게 */
+#en-button,
+body.is-kr #kr-button {
+  color: var(--ink);
+}
+
+body.is-kr #en-button {
+  color: var(--mute);
+}
+
+/* 한국어는 기본으로 숨기고, body에 is-kr이 붙으면 영어 대신 보여주기 */
+.kr {
+  display: none;
+}
+
+body.is-kr .kr {
+  display: inline;
+}
+
+body.is-kr .en {
+  display: none;
+}
+
+/* 프로젝트 웹사이트 링크 */
+.link {
+  text-decoration: underline;
+}
+
+.link:hover {
+  opacity: 0.5;
+}
+
+/* About 글: 왼쪽 위에서 열려요 */
 .about {
   position: fixed;
   top: 0;
-  right: 0;
+  left: 0;
   width: 320px;
   padding: 64px 32px 32px;
   background-color: var(--ink);
@@ -118,11 +165,6 @@ button {
 
 .about p {
   margin-bottom: 12px;
-}
-
-/* About이 열리면 버튼 글씨도 흰색 */
-.about.is-open ~ .header #about-button {
-  color: var(--bg);
 }
 
 
@@ -157,90 +199,6 @@ button {
   display: flex;
   justify-content: space-between;
   margin-top: 8px;
-}
-
-
-/* ---------- Index 패널 (왼쪽 위) ---------- */
-
-.panel {
-  position: fixed;
-  left: 0;
-  top: 0;
-  width: 120px;
-  background-color: var(--ink);
-  color: var(--bg);
-  z-index: 40;
-  transition: width 0.5s ease;
-}
-
-.panel__tab {
-  width: 100%;
-  padding: 4px 10px;
-  display: flex;
-  justify-content: space-between;
-  align-items: center;
-}
-
-/* 햄버거 세 줄 */
-.burger {
-  width: 18px;
-  height: 7px;
-  border-top: 1px solid var(--bg);
-  border-bottom: 1px solid var(--bg);
-  position: relative;
-}
-
-.burger::after {
-  content: "";
-  position: absolute;
-  top: 2px;
-  left: 0;
-  width: 100%;
-  border-top: 1px solid var(--bg);
-}
-
-.panel__body {
-  display: none;
-  padding: 16px 10px 24px;
-}
-
-.panel.is-open {
-  width: 360px;
-}
-
-.panel.is-open .panel__body {
-  display: block;
-}
-
-.panel.is-open .burger {
-  border: none;
-  width: 14px;
-  height: 14px;
-}
-
-.panel.is-open .burger::before,
-.panel.is-open .burger::after {
-  content: "";
-  position: absolute;
-  top: 6px;
-  left: 0;
-  width: 100%;
-  border-top: 1px solid var(--bg);
-  transform: rotate(45deg);
-}
-
-.panel.is-open .burger::after {
-  transform: rotate(-45deg);
-}
-
-.panel__body a {
-  display: flex;
-  justify-content: space-between;
-  padding: 8px 16px 8px 0;
-}
-
-.panel__body a:hover span:last-child {
-  text-decoration: underline;
 }
 
 
@@ -308,12 +266,12 @@ button {
 
 .project__sub {
   color: var(--mute);
-  margin-bottom: 20px;
+  margin-bottom: 40px;
 }
 
+/* 선 없이 넓은 간격으로 섹션 나누기 */
 .row {
-  padding: 8px 0;
-  border-top: 1px solid rgba(58, 58, 58, 0.15);
+  margin-bottom: 40px;
 }
 
 .row > p:first-child {

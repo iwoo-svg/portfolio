@@ -10,19 +10,21 @@
 
   <!-- About -->
   <div class="about" id="about-panel">
-    <p>Iris Woo is a designer based in Providence and Seoul, currently studying at RISD.</p>
-    <p>Her work explores how information, language, and time can be turned into experiences people can touch, read, and leave behind.</p>
+    <p><span class="en">Iris Woo is a designer based in Providence and Seoul, currently studying at RISD.</span><span class="kr">Iris Woo는 프로비던스와 서울을 기반으로 활동하는 디자이너이며, 현재 RISD에서 공부하고 있습니다.</span></p>
+    <p><span class="en">Her work explores how information, language, and time can be turned into experiences people can touch, read, and leave behind.</span><span class="kr">정보, 언어, 시간을 사람들이 만지고, 읽고, 남길 수 있는 경험으로 바꾸는 작업을 합니다.</span></p>
     <p>iwoo@risd.edu</p>
   </div>
 
-  <!-- 상단 -->
+  <!-- 상단: 가운데 이름, 오른쪽 KR / EN -->
   <header class="header">
-    <span></span>
-    <a class="logo" href="index.html">Iris <i>W</i>oo</a>
     <button id="about-button">About</button>
+    <a class="logo" href="index.html">Iris <i>W</i>oo</a>
+    <p class="lang">
+      <button id="kr-button">KR</button> / <button id="en-button">EN</button>
+    </p>
   </header>
 
-  <!-- 가운데: 작업 네 개 (2:3 비율) -->
+  <!-- 가운데: 작업 네 개 (3:2 비율) -->
   <main class="works">
     <a class="work" href="eschaton.html">
       <img src="images/cover-eschaton.jpg" alt="Eschaton">
@@ -42,20 +44,6 @@
     </a>
   </main>
 
-  <!-- 왼쪽 위: Index 패널 -->
-  <div class="panel" id="index-panel">
-    <button class="panel__tab" id="index-button">
-      <span>Index</span>
-      <span class="burger"></span>
-    </button>
-    <nav class="panel__body">
-      <a href="index.html"><span>000</span><span>All Works</span></a>
-      <a href="eschaton.html"><span>001</span><span>Eschaton</span></a>
-      <a href="naitkaps.html"><span>002</span><span>Naitkaps</span></a>
-      <a href="not-part-of-the-mix.html"><span>003</span><span>Not Part of the Mix</span></a>
-      <a href="aisthesis.html"><span>004</span><span>Aisthēsis</span></a>
-    </nav>
-  </div>
 
   <script src="script.js"></script>
 </body>

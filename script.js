@@ -1,18 +1,33 @@
-// ---------- 패널 열고 닫기 ----------
+// ---------- About 열고 닫기 ----------
 // 버튼을 누르면 is-open 클래스를 붙였다 뗐다 해요.
-
-const indexPanel = document.querySelector("#index-panel");
-const indexButton = document.querySelector("#index-button");
-
-indexButton.addEventListener("click", function () {
-  indexPanel.classList.toggle("is-open");
-});
 
 const aboutPanel = document.querySelector("#about-panel");
 const aboutButton = document.querySelector("#about-button");
 
 aboutButton.addEventListener("click", function () {
   aboutPanel.classList.toggle("is-open");
+});
+
+
+// ---------- KR / EN ----------
+// body에 is-kr 클래스를 붙이면 한국어, 떼면 영어가 보여요.
+
+const krButton = document.querySelector("#kr-button");
+const enButton = document.querySelector("#en-button");
+
+// 고른 언어를 브라우저에 저장해 두면 다른 페이지로 가도 그대로예요.
+if (localStorage.getItem("lang") === "kr") {
+  document.body.classList.add("is-kr");
+}
+
+krButton.addEventListener("click", function () {
+  document.body.classList.add("is-kr");
+  localStorage.setItem("lang", "kr");
+});
+
+enButton.addEventListener("click", function () {
+  document.body.classList.remove("is-kr");
+  localStorage.setItem("lang", "en");
 });
 
 

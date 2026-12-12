@@ -6,23 +6,25 @@
   <title>Eschaton — Iris Woo</title>
   <link rel="stylesheet" href="style.css">
 </head>
-<body class="project-page">
+<body>
 
   <!-- About -->
   <div class="about" id="about-panel">
-    <p>Iris Woo is a designer based in Providence and Seoul, currently studying at RISD.</p>
-    <p>Her work explores how information, language, and time can be turned into experiences people can touch, read, and leave behind.</p>
+    <p><span class="en">Iris Woo is a designer based in Providence and Seoul, currently studying at RISD.</span><span class="kr">Iris Woo는 프로비던스와 서울을 기반으로 활동하는 디자이너이며, 현재 RISD에서 공부하고 있습니다.</span></p>
+    <p><span class="en">Her work explores how information, language, and time can be turned into experiences people can touch, read, and leave behind.</span><span class="kr">정보, 언어, 시간을 사람들이 만지고, 읽고, 남길 수 있는 경험으로 바꾸는 작업을 합니다.</span></p>
     <p>iwoo@risd.edu</p>
   </div>
 
-  <!-- 상단 -->
+  <!-- 상단: 가운데 이름, 오른쪽 KR / EN -->
   <header class="header">
-    <span></span>
-    <a class="logo" href="index.html">Iris <i>W</i>oo</a>
     <button id="about-button">About</button>
+    <a class="logo" href="index.html">Iris <i>W</i>oo</a>
+    <p class="lang">
+      <button id="kr-button">KR</button> / <button id="en-button">EN</button>
+    </p>
   </header>
 
-  <a class="back" href="index.html">← All works</a>
+  <a class="back" href="index.html">← <span class="en">All works</span><span class="kr">전체 작업</span></a>
 
   <main class="project">
 
@@ -43,33 +45,27 @@
     <!-- 오른쪽: 작업 설명 -->
     <div class="project__info">
       <p class="project__title">Eschaton</p>
-      <p class="project__sub">Motion Series</p>
+      <p class="project__sub"><span class="en">Ongoing project</span><span class="kr">진행 중인 프로젝트</span></p>
       <div class="row">
-        <p>Overview</p>
-        <p>A series of short moving images imagining the end of the world through mythical creatures, fire, and light.</p>
+        <p><span class="en">Overview</span><span class="kr">개요</span></p>
+        <p><span class="en">A series of short moving images imagining the end of the world through mythical creatures, fire, and light. A book of the series is currently in progress.</span><span class="kr">신화 속 생명체, 불, 빛을 통해 세계의 끝을 상상한 짧은 무빙 이미지 시리즈입니다. 현재 이 시리즈로 책을 만들고 있습니다.</span></p>
       </div>
       <div class="row">
-        <p>Tools</p>
-        <p>Image generation, After Effects</p>
+        <p><span class="en">Period</span><span class="kr">기간</span></p>
+        <p><span class="en">2026 – Ongoing</span><span class="kr">2026 – 진행 중</span></p>
+      </div>
+      <div class="row">
+        <p><span class="en">Deliverables</span><span class="kr">결과물</span></p>
+        <p><span class="en">Motion series<br>Book (in progress)</span><span class="kr">모션 시리즈<br>책 (제작 중)</span></p>
+      </div>
+      <div class="row">
+        <p><span class="en">Tools</span><span class="kr">툴</span></p>
+        <p><span class="en">Image generation, After Effects</span><span class="kr">이미지 생성, After Effects</span></p>
       </div>
     </div>
 
   </main>
 
-  <!-- 왼쪽 위: Index 패널 -->
-  <div class="panel" id="index-panel">
-    <button class="panel__tab" id="index-button">
-      <span>Index</span>
-      <span class="burger"></span>
-    </button>
-    <nav class="panel__body">
-      <a href="index.html"><span>000</span><span>All Works</span></a>
-      <a href="eschaton.html"><span>001</span><span>Eschaton</span></a>
-      <a href="naitkaps.html"><span>002</span><span>Naitkaps</span></a>
-      <a href="not-part-of-the-mix.html"><span>003</span><span>Not Part of the Mix</span></a>
-      <a href="aisthesis.html"><span>004</span><span>Aisthēsis</span></a>
-    </nav>
-  </div>
 
   <script src="script.js"></script>
 </body>
